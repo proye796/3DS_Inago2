@@ -1,6 +1,6 @@
-# 이나즈마 일레븐 GO2 크로노 스톤 열풍·뇌명 3DS 한국어 패치 v1.0.2
+# 이나즈마 일레븐 GO2 크로노 스톤 열풍·뇌명 3DS 한국어 패치 v1.0.5
 
-배포일: 2026-12-14\
+배포일: 2026-12-17\
 대상: 일본판 두 판 — 열풍 CTR-P-ANPJ, 뇌명 CTR-P-ARAJ, 모두 실행 코드 Ver.1.3
 
 배포 ZIP에는 원본 ROM이나 패치 완료 ROM이 포함되지 않습니다. 정품에서 추출한 일본판 원본이 필요합니다. 열풍과 뇌명은 같은 패치 도구를 씁니다. 두 판 중 가지고 있는 판의 원본을 넣으세요.
@@ -38,21 +38,21 @@
 
 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|
-| IEGO2_Neppuu_KR_v1.0.2.3ds | 2,586,083,328 | dbfa849dc08f8879649ccd4432910a98a44aa91df71ecd3e426f79c1d180c156 |
-| IEGO2_Raimei_KR_v1.0.2.3ds | 2,586,083,328 | d5f3a0f1d5ce1744dc3c4d64f2b8a9f5c2d2e0101d2617eb24af5523c6f11ee0 |
+| IEGO2_Neppuu_KR_v1.0.5.3ds | 2,585,702,400 | 966617c63175e1798d3d68cc151dddd23a25bab04e3f6caee9dafa5d313db27d |
+| IEGO2_Raimei_KR_v1.0.5.3ds | 2,585,702,400 | 3f6d0a6369790029e1989085aae62263de5c8b85bc6da1557b06801a816a27d7 |
 
 결과 SHA-1
 
-- IEGO2_Neppuu_KR_v1.0.2.3ds — `83bba64f048a97d7014910979373a6eae8c56027`
-- IEGO2_Raimei_KR_v1.0.2.3ds — `c3cd1f7a26288b33d2ad1f214a2097b629b59540`
+- IEGO2_Neppuu_KR_v1.0.5.3ds — `c7d6b5718487ecfbffd4576a3b7d6d09b4f3ce75`
+- IEGO2_Raimei_KR_v1.0.5.3ds — `e53f08b301c10be02f859f477776bbc65e0a389c`
 
 같은 판이어도 덤프의 파티션 구성이 다르면 결과 ROM 전체의 해시가 달라질 수 있습니다. Luma3DS·Azahar/Citra용 폴더의 파일은 다음과 같습니다.
 
 | 판 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|---|
-| 열풍·뇌명 공통 | `romfs/ie5_a.fa` | 861,665,040 | a7e7f72412faa1afbd7327018387e0eabfdec05024653c03cabb6aa78263bde5 |
-| 열풍·뇌명 공통 | `romfs/ie5_b.fa` | 391,237,136 | cf338ff92d0426b02f05712fb04d96758b57ff722899acc334828445014510af |
-| 열풍·뇌명 공통 | `code.ips` | 75,456 | 83d704062928da924598f5fa24d7b5cd55d13fe9451b0297f17379fe5b79066e |
+| 열풍·뇌명 공통 | `romfs/ie5_a.fa` | 861,664,976 | 64a660129bbb72850b878669a8171a4c602d3652720038bfc9c04eb55b05bad2 |
+| 열풍·뇌명 공통 | `romfs/ie5_b.fa` | 390,857,360 | 1768f382fa2a2d72d69e9c673365bd32f541817a2e00ea8318f9c2294a346a3b |
+| 열풍·뇌명 공통 | `code.ips` | 75,480 | fefbadfb8f6dcfde2af0278b0e9d4689c33e50d5bd59d51cf7ea260634a5e5a0 |
 
 Luma3DS에서는 `code.ips`를 타이틀 ID 폴더 바로 아래에, Azahar/Citra에서는 그 안의 `exefs/code.ips`에 둡니다. 게임 데이터가 같아도 두 판의 타이틀 ID는 다릅니다.
 
@@ -60,13 +60,15 @@ Luma3DS에서는 `code.ips`를 타이틀 ID 폴더 바로 아래에, Azahar/Citr
 
 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|
-| IEGO2_한글패치_v1.0.2.exe | 50,069,285 | 698c37d9ed3d45760aae19b2fe46b8c4e4368931333e6f38b76c5f784e4ac00f |
-| 설치_안내.txt | 8,461 | 8ebbbd09623dd6bdf73253d216b9b50bdf428763c3623fb741090df4daa9b630 |
-| 제3자_라이선스.txt | 951 | 1bff41409729f11ee3ec03cbd13d744d0a0a7cc67fd44c1c570b45f7711f9f51 |
+| IEGO2_KR_Patch_v1.0.5.zip | 48,712,824 | ebddf4abed031fd875cf36e52ef2ba513343bf043023b109753104309fe7a8ea |
+| IEGO2_한글패치_v1.0.5.exe | 48,865,283 | ad32cbb733ef3fea1604f50400ed9cdd476ebfc5d67d580d6a986270f2e3f7b7 |
+| 설치_안내.txt | 8,461 | f14fdc2da1881438b582b7f43c6fb373d6024bae94d64c5b3373434ed913c78d |
+| 제3자_라이선스.txt | 951 | 756683a7ff486c612b76f4243ed51a03a4968552a6fea9e980fc370649639d80 |
+| RELEASE_NOTES.md | 23,917 | 500bdc6cf503124463f0a5f0b87036b26d243501ed0a0b4d420913e558b59a8f |
 
-`IEGO2_KR_Patch_v1.0.2.zip`에는 Windows 패치 도구(`IEGO2_한글패치_v1.0.2.exe`), 설치 안내(`설치_안내.txt`), 배포문(`RELEASE_NOTES.md`), 제3자 라이선스(`제3자_라이선스.txt`)가 들어 있습니다.
+`IEGO2_KR_Patch_v1.0.5.zip`에는 Windows 패치 도구(`IEGO2_한글패치_v1.0.5.exe`), 설치 안내(`설치_안내.txt`), 배포문(`RELEASE_NOTES.md`), 제3자 라이선스(`제3자_라이선스.txt`)가 들어 있습니다.
 
-ZIP과 이 배포문의 SHA-256은 압축 파일과 함께 제공하는 `SHA256SUMS.txt`에서 확인할 수 있습니다.
+배포 파일의 해시는 [SHA256SUMS.txt](SHA256SUMS.txt)에서도 확인할 수 있습니다.
 
 ## 추가 기능
 

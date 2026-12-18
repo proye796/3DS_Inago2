@@ -1,11 +1,9 @@
-# 이나즈마 일레븐 GO2 크로노 스톤 열풍·뇌명 3DS 한국어 패치 v1.0.5.1
+# 이나즈마 일레븐 GO2 크로노 스톤 열풍·뇌명 3DS 한국어 패치 v1.0.6
 
 배포일: 2026-12-18\
 대상: 일본판 두 판 — 열풍 CTR-P-ANPJ, 뇌명 CTR-P-ARAJ, 모두 실행 코드 Ver.1.3
 
 배포 ZIP에는 원본 ROM이나 패치 완료 ROM이 포함되지 않습니다. 정품에서 추출한 일본판 원본이 필요합니다. 열풍과 뇌명은 같은 패치 도구를 씁니다. 두 판 중 가지고 있는 판의 원본을 넣으세요.
-
-게임 글과 실행 코드, 추가 기능은 v1.0.5와 같습니다. 두 판의 빌드 파일을 검사했습니다. v1.0.5.1의 게임 화면과 실제 플레이는 확인하지 않았습니다.
 
 ## 지원 원본
 
@@ -40,13 +38,13 @@
 
 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|
-| IEGO2_Neppuu_KR_v1.0.5.1.3ds | 2,585,702,400 | dead6c618f79f17ff8ce54cd6d49f191bc0b6ed89285c87ee4eac970c6307b9b |
-| IEGO2_Raimei_KR_v1.0.5.1.3ds | 2,585,702,400 | 31dd116d13e7e4429b0df3574fa42fc64cf969ae86a30f409fdae2458b1f3956 |
+| IEGO2_Neppuu_KR_v1.0.6.3ds | 2,585,702,400 | a5cb2f6a2232e8fd03b6cdedeb040608daf1348a9a15430222066d3802e5dc37 |
+| IEGO2_Raimei_KR_v1.0.6.3ds | 2,585,702,400 | 162f9ad78a492548cb6fc655933cabd41399ced60b7a0d773f9399030b2607e9 |
 
 결과 SHA-1
 
-- IEGO2_Neppuu_KR_v1.0.5.1.3ds — `c55767560f59e36dc93692fa6da9cf05d1bfa6e4`
-- IEGO2_Raimei_KR_v1.0.5.1.3ds — `926e16138efad8c9db5e80766842d5783fbe3d69`
+- IEGO2_Neppuu_KR_v1.0.6.3ds — `d571f6e998f1331d36cf41771d5547a7118c095c`
+- IEGO2_Raimei_KR_v1.0.6.3ds — `d21ee8820d53cd723c32340ac723557e90d206db`
 
 같은 판이어도 덤프의 파티션 구성이 다르면 결과 ROM 전체의 해시가 달라질 수 있습니다. Luma3DS·Azahar/Citra용 폴더의 파일은 다음과 같습니다.
 
@@ -54,7 +52,7 @@
 |---|---|---|---|
 | 열풍·뇌명 공통 | `romfs/ie5_a.fa` | 861,664,976 | 64a660129bbb72850b878669a8171a4c602d3652720038bfc9c04eb55b05bad2 |
 | 열풍·뇌명 공통 | `romfs/ie5_b.fa` | 390,857,952 | 5c5405277ab9f3fe7678656060b9690d7046ba392885db180a2d06826b76fb92 |
-| 열풍·뇌명 공통 | `code.ips` | 75,480 | fefbadfb8f6dcfde2af0278b0e9d4689c33e50d5bd59d51cf7ea260634a5e5a0 |
+| 열풍·뇌명 공통 | `code.ips` | 75,722 | 9f99eafcdfd24124a7f76a1936eab7cd03528e82788f6bcc55ad85983e5031a9 |
 
 Luma3DS에서는 `code.ips`를 타이틀 ID 폴더 바로 아래에, Azahar/Citra에서는 그 안의 `exefs/code.ips`에 둡니다. 게임 데이터가 같아도 두 판의 타이틀 ID는 다릅니다.
 
@@ -62,13 +60,15 @@ Luma3DS에서는 `code.ips`를 타이틀 ID 폴더 바로 아래에, Azahar/Citr
 
 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|
-| IEGO2_한글패치_v1.0.5.1.exe | 48,871,239 | 0bc0e6ff5a9d48ce8150bfe1cac657ef27800d24e0855aafd5f89665fd6119b5 |
-| 설치_안내.txt | 8,469 | 54615bbc536086ea50a53469e4d60fa03fc41e2de91736ab201056762b4ee582 |
-| 제3자_라이선스.txt | 953 | 10efc8e7a5c88c1ef2751ad4f9007b07c34538ec8d49c9064ffccbbb286d38ef |
+| IEGO2_KR_Patch_v1.0.6.zip | 48,720,646 | f447683bce866ed790e7572838b72f3f93f3d2163a21ae99366176d9ffe44894 |
+| IEGO2_한글패치_v1.0.6.exe | 48,872,639 | 44cbaa4aa24453056c1ec24c5ca0f5e261934cdb0efc95830d8d6a6f6a5169c6 |
+| 설치_안내.txt | 8,461 | c88c456bfceaf095e2ed02ae42f791e42dfd42f7b855bddfda22ef1b7c7e50bf |
+| 제3자_라이선스.txt | 951 | 470efafb4048c51c506e704d1d0de16fbdf0aaa308d300858632991ac9f3cb96 |
+| RELEASE_NOTES.md | 25,952 | ae227b23a4d21060f81375d4c169d44daacac1e3c9588b51ecb87317d8eb3f08 |
 
-`IEGO2_KR_Patch_v1.0.5.1.zip`에는 Windows 패치 도구(`IEGO2_한글패치_v1.0.5.1.exe`), 설치 안내(`설치_안내.txt`), 배포문(`RELEASE_NOTES.md`), 제3자 라이선스(`제3자_라이선스.txt`)가 들어 있습니다.
+`IEGO2_KR_Patch_v1.0.6.zip`에는 Windows 패치 도구(`IEGO2_한글패치_v1.0.6.exe`), 설치 안내(`설치_안내.txt`), 배포문(`RELEASE_NOTES.md`), 제3자 라이선스(`제3자_라이선스.txt`)가 들어 있습니다.
 
-ZIP과 이 배포문의 SHA-256은 압축 파일과 함께 제공하는 `SHA256SUMS.txt`에서 확인할 수 있습니다.
+배포 파일의 해시는 [SHA256SUMS.txt](SHA256SUMS.txt)에서도 확인할 수 있습니다.
 
 ## 추가 기능
 
